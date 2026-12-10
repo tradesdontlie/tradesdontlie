@@ -12,10 +12,8 @@ from xml.sax.saxutils import escape
 
 OWNER = "tradesdontlie"
 REPOS = [
-    "tradingview-mcp",
     "task-manager-mcp",
     "pine-script-v6-extension",
-    "pinescript-development-workspace",
     "pinescript-compiler",
     "prop-firm-monte-carlo",
 ]

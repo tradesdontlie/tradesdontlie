@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="#the-daily-profiler">PRODUCT PORTFOLIO</a> &nbsp; / &nbsp;
-  <a href="#open-source-flagship">TRADINGVIEW MCP</a> &nbsp; / &nbsp;
+  <a href="#independent-builds">INDEPENDENT BUILDS</a> &nbsp; / &nbsp;
   <a href="#languages--tooling">LANGUAGES + TOOLING</a>
 </p>
 
@@ -61,14 +61,6 @@ Alongside The Daily Profiler, I build tools for market analysis, business operat
 - **Custom game engine:** A 2D action RPG on my own C++ engine, with rendering and live editing tools. C++ and SDL3. Pre-alpha.
 
 </details>
-
-## Open-source flagship
-
-<a href="https://github.com/tradesdontlie/tradingview-mcp"><img src="assets/tdl/tradingview-mcp.svg" width="100%" alt="TradingView MCP — Connect AI agents to TradingView Desktop for Pine Script development, chart navigation, indicators, and automation."></a>
-
-**6,700+ GitHub stars.** Connects Claude Code to a locally running TradingView Desktop session through MCP and Chrome DevTools Protocol. [Explore the code](https://github.com/tradesdontlie/tradingview-mcp) · [Research notes](https://github.com/tradesdontlie/tradingview-mcp/blob/HEAD/RESEARCH.md)
-
-<sub>Independent and unofficial. Chart interaction and research only; it does not execute real trades.</sub>
 
 ## Languages & tooling
 
