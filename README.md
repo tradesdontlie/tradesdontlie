@@ -4,12 +4,13 @@
 
 <p align="center">
   <strong>Co-Founder &amp; Chief Product Officer at <a href="https://thedailyprofiler.com/about">The Daily Profiler</a></strong><br>
-  I build software for traders, create AI tools, and help a team turn ideas into working products.
+  Building quantitative trading software, AI agent tooling, and ground-up systems.
 </p>
 
 <p align="center">
   <a href="#the-daily-profiler">PRODUCT PORTFOLIO</a> &nbsp; / &nbsp;
   <a href="#independent-builds">INDEPENDENT BUILDS</a> &nbsp; / &nbsp;
+  <a href="#open-source">OPEN SOURCE</a> &nbsp; / &nbsp;
   <a href="#languages--tooling">LANGUAGES + TOOLING</a>
 </p>
 
@@ -37,7 +38,6 @@ The portfolio includes customer products, internal tools, active development, an
 - **Education + Media:** Bootcamp, curriculum, and lesson studios. Video production and rendering.
 - **AI + Automation:** Agents, memory, planning, and skills. Content and publishing workflows.
 
-
 **Inside Candle Science & Enterprise Journal**
 
 <br>
@@ -54,7 +54,7 @@ Alongside The Daily Profiler, I build tools for market analysis, business operat
 <img src="assets/tdl/independent-builds.svg" width="100%" alt="Independent builds: charting workbench (Rust, Python, TypeScript; in development), business operating platform (Python, TypeScript; in development), and custom game engine (C++, SDL3; pre-alpha).">
 
 <details>
-<summary>Project descriptions &amp; technology</summary>
+<summary><strong>Project descriptions &amp; technology</strong></summary>
 
 - **Charting workbench:** Charts, studies, drawing tools, and live data in a custom market-analysis workspace. Rust, Python, and TypeScript. In development.
 - **Business operating platform:** Sales, customer delivery, communications, and service operations. Python and TypeScript. In development.
@@ -62,14 +62,35 @@ Alongside The Daily Profiler, I build tools for market analysis, business operat
 
 </details>
 
+## Open source
+
+Selected public tools for AI agent workflows, quantitative risk simulation, and automated backtesting.
+
+<p align="center">
+  <a href="https://github.com/tradesdontlie/task-manager-mcp"><img src="assets/tdl/task-manager.svg" width="49%" alt="Task Manager MCP — Project planning and task tracking via Model Context Protocol."></a>
+  <a href="https://github.com/tradesdontlie/prop-firm-monte-carlo"><img src="assets/tdl/monte-carlo.svg" width="49%" alt="Prop Firm Monte Carlo — Simulate drawdown, survival, and risk under evaluation rules."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/tradesdontlie/option-omega-mcp-research"><img src="assets/tdl/option-omega.svg" width="49%" alt="Option Omega Research — Resumable MCP backtests, native optimizer sweeps, and compact local research summaries."></a>
+  <a href="https://github.com/tradesdontlie/covering-queen-calculator"><img src="assets/tdl/queen-calculator.svg" width="49%" alt="Covering the Queen — Futures exit strategy calculator for risk-free and full recovery scenarios."></a>
+</p>
+
+<p align="center">
+  Also public:
+  <a href="https://github.com/tradesdontlie/ralph-loop-skills">Ralph Loop Skills</a> &nbsp; · &nbsp;
+  <a href="https://github.com/tradesdontlie/sprint-manager-pro">Sprint Manager Pro</a> &nbsp; · &nbsp;
+  <a href="https://github.com/tradesdontlie/ninjatrader-custom-scripts">NinjaTrader 8 Scripts</a> &nbsp; · &nbsp;
+  <a href="https://github.com/tradesdontlie?tab=repositories"><strong>All repositories ↗</strong></a>
+</p>
+
 ## Languages & tooling
 
 Across my personal and team projects—public and private. This reflects the codebases I build in and help guide, rather than a ranking by public commit count.
 
-<img src="assets/tdl/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Rust, C++, C#, Go, GDScript, Pine Script, MQL5, CUDA, and HLSL.">
+<img src="assets/tdl/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Rust, C++, C#, Go, GDScript, SQL, MQL5, CUDA, and HLSL.">
 
 - **Web & templates:** HTML, CSS, SCSS, Astro, MDX, Jinja, Mako.
-- **Data & shaders:** SQL, PL/pgSQL, GDShader.
+- **Data & shaders:** PostgreSQL, PL/pgSQL, SQLite, GDShader.
 - **Scripting & automation:** Shell, PowerShell, Windows Batch, VBScript.
 - **Build & deployment:** CMake, Makefiles, Dockerfiles.
 
@@ -77,4 +98,4 @@ Across my personal and team projects—public and private. This reflects the cod
   <img src="assets/tdl/build-loop.svg" width="100%" alt="Research. Build. Test. Ship. Repeat.">
 </p>
 
-<p align="center"><sub>ANDREW BABCOCK &nbsp; / &nbsp; <strong>TRADESDONTLIE</strong> &nbsp; / &nbsp; <a href="https://thedailyprofiler.com">THE DAILY PROFILER</a></sub></p>
+<p align="center"><sub>ANDREW BABCOCK &nbsp; / &nbsp; <strong>TRADESDONTLIE</strong> &nbsp; / &nbsp; <a href="https://thedailyprofiler.com">THE DAILY PROFILER</a> &nbsp; / &nbsp; <a href="https://x.com/Tradesdontlie">X (@TRADESDONTLIE)</a></sub></p>

@@ -13,9 +13,11 @@ from xml.sax.saxutils import escape
 OWNER = "tradesdontlie"
 REPOS = [
     "task-manager-mcp",
-    "pine-script-v6-extension",
-    "pinescript-compiler",
     "prop-firm-monte-carlo",
+    "option-omega-mcp-research",
+    "covering-queen-calculator",
+    "ralph-loop-skills",
+    "sprint-manager-pro",
 ]
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "assets", "cards")
 
